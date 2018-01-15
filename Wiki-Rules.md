@@ -17,7 +17,7 @@ Adding In Page:
 
 Adding To Contents (Both Main and Others):
 
-Do It In Alphebeticl Order, Except for the Top Link (The One Linking It To The Contents)
+Do It In Alphebeticl Order, Except for the Top Link ((And In The Case Of The Main, The Top 2) (The One Linking It To The Contents)
 
 
 Unchangeable Things:
