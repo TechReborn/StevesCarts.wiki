@@ -27,4 +27,4 @@ Unchangeable Things:
 4. Page Names
 
 Contributers
-Please don't edit. This will contain links to people who contributed to this wiki! (In ALphebetical Order except for the top 2)
+Please don't edit. This will contain links to people who contributed to this wiki! (In Alphebetical Order except for the top 2)
