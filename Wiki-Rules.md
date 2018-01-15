@@ -23,7 +23,7 @@ Do It In Alphebeticl Order, Except for the Top Link (The One Linking It To The C
 Unchangeable Things:
 1. Example Page
 2. Wiki Rules (Unless you made a New Contents Page, In Which Case Add In What Constitutes It.)
-3. Main Table Of COntents (Unless you made a New Contents page, In Which case add it to the main Contents, (In Alphebetical Order))
+3. Main Table Of COntents (Unless you made a New Contents page, In Which case add it to the main [Contents](https://github.com/TechReborn/StevesCarts/wiki/Contents), (In Alphebetical Order))
 4. Page Names
 
 Contributers
