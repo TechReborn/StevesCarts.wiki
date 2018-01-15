@@ -4,7 +4,7 @@
 
 [Modules](https://github.com/TechReborn/StevesCarts/wiki/Modules)
 
-[Misc Items](https://github.com/TechReborn/StevesCarts/wiki/Misc-Things)
+[Misc Items](https://github.com/TechReborn/StevesCarts/wiki/Misc-Items)
 
 [Upgrades](https://github.com/TechReborn/StevesCarts/wiki/Upgrades)
 
