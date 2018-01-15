@@ -1,1 +1,1 @@
-W
+[Wiki Rules](https://github.com/TechReborn/StevesCarts/wiki/Wiki-Rules)
