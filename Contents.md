@@ -1,10 +1,10 @@
 [Home](https://github.com/TechReborn/StevesCarts/wiki)
 
+[Contributers](https://github.com/TechReborn/StevesCarts/wiki/Contributors)
+
 [Blocks](https://github.com/TechReborn/StevesCarts/wiki/Blocks)
 
 [Components](https://github.com/TechReborn/StevesCarts/wiki/Commponents)
-
-[Contributers](https://github.com/TechReborn/StevesCarts/wiki/Contributors)
 
 [Modules](https://github.com/TechReborn/StevesCarts/wiki/Modules)
 
