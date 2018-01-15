@@ -4,7 +4,7 @@ What Constitutes A Block:
 
 What Constitutes A Component:
 
-What Constitutes a Misc.:
+What Constitutes a Misc:
 
 What Constitutes A Module:
 
