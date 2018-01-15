@@ -2,4 +2,8 @@
 
 What Constitutes A Block:
 
+What Constitutes A Component:
+
 What Constitutes A Module:
+
+What Constitutes A Upgrade
