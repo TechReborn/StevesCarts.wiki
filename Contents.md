@@ -10,6 +10,8 @@
 
 [Misc Items](https://github.com/TechReborn/StevesCarts/wiki/Misc-Items)
 
+[Recommend/Required Mods](https://github.com/TechReborn/StevesCarts/wiki/Recomended-Required-Mods)
+
 [Upgrades](https://github.com/TechReborn/StevesCarts/wiki/Upgrades)
 
 [Wiki Rules](https://github.com/TechReborn/StevesCarts/wiki/Wiki-Rules)
