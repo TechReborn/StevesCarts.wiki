@@ -26,5 +26,5 @@ Unchangeable Things:
 3. Main Table Of COntents (Unless you made a New Contents page, In Which case add it to the main [Contents](https://github.com/TechReborn/StevesCarts/wiki/Contents), (In Alphebetical Order))
 4. Page Names
 
-Contributers:
+[Contributers](https://github.com/TechReborn/StevesCarts/wiki/Contributors):
 Please don't edit. This will contain links to people who contributed to this wiki! (In Alphebetical Order except for the top 2)
