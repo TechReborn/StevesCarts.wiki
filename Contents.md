@@ -2,7 +2,7 @@
 
 [Blocks](https://github.com/TechReborn/StevesCarts/wiki/Blocks)
 
-[Comonents](https://github.com/TechReborn/StevesCarts/wiki/Commponents)
+[Components](https://github.com/TechReborn/StevesCarts/wiki/Commponents)
 
 [Contributers](https://github.com/TechReborn/StevesCarts/wiki/Contributors)
 
