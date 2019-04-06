@@ -1,6 +1,6 @@
 [Home](https://github.com/TechReborn/StevesCarts/wiki)
 
-[Contribours And Sources](https://github.com/TechReborn/StevesCarts/wiki/Contributors-And-Sources)
+[Contributors And Sources](https://github.com/TechReborn/StevesCarts/wiki/Contributors-And-Sources)
 
 [Blocks](https://github.com/TechReborn/StevesCarts/wiki/Blocks)
 
